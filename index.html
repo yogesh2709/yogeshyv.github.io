@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yogesh Vishwanathan | Portfolio</title>
+
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      margin: 0;
+      padding: 0 2rem;
+      background: #121212;
+      color: #f1f1f1;
+    }
+
+    header, footer {
+      text-align: center;
+      padding: 2rem 0;
+      background: #1f1f1f;
+    }
+
+    header h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    section {
+      max-width: 800px;
+      margin: 2rem auto;
+    }
+
+    .project, .edu, .experience {
+      background: #1e1e1e;
+      padding: 1rem;
+      margin-bottom: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 1rem;
+    }
+
+    a {
+      color: #90caf9;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .resume {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background: #2196f3;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .resume:hover {
+      background: #1976d2;
+    }
+
+    /* Skills Icon Animation */
+    .project h3 i {
+      margin-right: 8px;
+      color: #64b5f6;
+      transition: transform 0.2s ease, color 0.3s ease;
+    }
+
+    .project h3:hover i {
+      transform: scale(1.2);
+      color: #ffcc80;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Yogesh Vishwanathan</h1>
+    <p>MS in Computer Science @ Syracuse University | SDE @ AWS</p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I work as a Software Engineer on the DynamoDB Request Router team. Our team plays a crucial role in DynamoDB's infrastructure by building and maintaining the service that connects customers to DynamoDB endpoints across all AWS regions. We ensure that every customer request is securely authenticated, properly authorized, and efficiently routed to the right storage endpoint. In addition to handling the routing infrastructure, we're also responsible for optimizing the customer experience around DynamoDB APIs, making it as seamless as possible for users to create, manage, and access their tables and indexes. We take pride in maintaining high availability, scalability, and low latency while serving as the gateway to DynamoDB's global infrastructure.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <strong>Syracuse University</strong><br />
+      MS in Computer Science<br />
+      Graduation Date: May 2023
+    </div>
+    <div class="edu">
+      <strong>Mumbai University</strong><br />
+      BE in Computer Engineering<br />
+      Graduation Date: June 2021
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    
+    <div class="experience">
+      <strong>Software Dev Engineer – AWS DynamoDB</strong><br />
+      <em>Nov 2024 – Present</em>
+    </div>
+
+    <div class="experience">
+      <strong>Data Analyst – Capital One</strong><br />
+      <em>Apr 2024 – Nov 2024</em>
+      <ul>
+        <li>Led data segmentation, classification, and clustering for campaign optimization.</li>
+        <li>Improved data integration by 30% via Jenkins, GitHub APIs, and custom pipelines.</li>
+        <li>Enhanced ETL performance by 25% using SQL tuning and Python scripting.</li>
+        <li>Boosted marketing engagement by 15% with data-driven personalization strategies.</li>
+      </ul>
+    </div>
+
+    <div class="experience">
+      <strong>Data Analyst – Syracuse University (EECS)</strong><br />
+      <em>Jun 2023 – Mar 2024</em>
+      <ul>
+        <li>Built scalable data architecture improving data access and reliability by 35%.</li>
+        <li>Streamlined ETL with Python/SQL, cutting manual analysis time by 40%.</li>
+        <li>Migrated warehouse infrastructure to AWS EC2 cloud-based solution.</li>
+        <li>Conducted rigorous API testing to ensure backend data integrity.</li>
+      </ul>
+    </div>
+
+    <div class="experience">
+      <strong>Data Analyst – Syracuse University</strong><br />
+      <em>May 2022 – May 2023</em>
+      <ul>
+        <li>Reduced reporting time by 40% and improved accuracy by 70% via Tableau dashboards.</li>
+        <li>Developed automated test cases and performed end-to-end API testing.</li>
+        <li>Built data pipelines and supported stakeholder decision-making with insights.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li>
+        <strong><a href="https://github.com/yogesh2709/SIH_2020" target="_blank">Attention Span Detection for Online Lectures</a></strong><br />
+        Real-time system using OpenCV + PyAudio with Twilio WebRTC, attendance tracking, and facial landmark detection via FaceNet + MTCNN.
+      </li>
+      <li>
+        <strong><a href="https://github.com/yogesh2709/DPS_Android_App" target="_blank">Orange Safe Campus Escort Shuttle App</a></strong><br />
+        Android + Flask app for 30K+ Syracuse students with Google Maps API and JWT-secured user auth.
+      </li>
+      <li>
+        <strong>Gesture Keyboard for Deaf & Dumb</strong><br />
+        Arduino + MPU-650 + flex sensor glove to interpret sign language; built prediction model from scratch.
+      </li>
+      <li>
+        <strong>Predict Closed Q’s in StackOverflow</strong><br />
+        Text classifier with 1D CNN to identify mod-flagged questions; applied pooling + convolution to extract text patterns.
+      </li>
+      <li>
+        <strong><a href="https://github.com/yogesh2709/Inventory-Management-System" target="_blank">Inventory Management System – IOCL</a></strong><br />
+        Python + SQLite desktop tool for inventory control; built UI for real-time stock tracking and update operations.
+      </li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+
+    <div class="project">
+      <h3><i class="fas fa-code"></i> Languages</h3>
+      <p>Python, Java, JavaScript, C/C++, Kotlin, Ruby</p>
+    </div>
+
+    <div class="project">
+      <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
+      <p>AWS (EC2, S3, RDS, DynamoDB, Redshift, Quicksight), Kubernetes, Docker, Jenkins</p>
+    </div>
+
+    <div class="project">
+      <h3><i class="fas fa-database"></i> Databases</h3>
+      <p>MySQL, SQLite, Redis, MongoDB, Firebase, Snowflake</p>
+    </div>
+
+    <div class="project">
+      <h3><i class="fas fa-cogs"></i> Frameworks & Libraries</h3>
+      <p>Django, Flask, React.js, AngularJS, Spring, Laravel, Flutter</p>
+      <p>Apache Spark, Hadoop, NumPy, Pandas, Seaborn, Matplotlib, TensorFlow, Keras, PyTorch</p>
+    </div>
+
+    <div class="project">
+      <h3><i class="fas fa-tools"></i> Tools</h3>
+      <p>Airflow, Selenium, BeautifulSoup, Tableau, Power BI, Alteryx, Salesforce, Microsoft Suite, Confluence</p>
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>Blog</h2>
+    <ul>
+      <li><a href="https://medium.com/@vishwanathan.yogesh17">Medium Articles by Yogesh</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>
+      <a href="mailto:yvishwanathan@gmail.com">Email</a> |
+      <a href="https://github.com/yogesh2709">GitHub</a> |
+      <a href="https://linkedin.com/in/yogesh-vishwanathan">LinkedIn</a>
+    </p>
+  </footer>
+</body>
+</html>
